@@ -34,15 +34,15 @@ Welcome to my GitHub bio. I'm a software engineer, open-source contributor, and 
 	<br>
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, November 28th, 2026, 12:40:17 PM
+Last Updated: Sunday, November 29th, 2026, 12:55:08 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [hyoban/hyoban.cc](https://github.com/hyoban/hyoban.cc)<br>
-2. ⭐ Starred [TanStack/router](https://github.com/TanStack/router)<br>
-3. ⬆️ Pushed undefined commit(s) to [wilfriedago/astrowind](https://github.com/wilfriedago/astrowind)<br>
-4. 💪 Opened PR [#21](undefined) in [wilfriedago/astrowind](https://github.com/wilfriedago/astrowind)<br>
-5. ⭐ Starred [sdorra/content-collections](https://github.com/sdorra/content-collections)<br>
+1. ⭐ Starred [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>
+2. ⭐ Starred [bpmn-io/dmn-js-examples](https://github.com/bpmn-io/dmn-js-examples)<br>
+3. ⭐ Starred [hyoban/hyoban.cc](https://github.com/hyoban/hyoban.cc)<br>
+4. ⭐ Starred [TanStack/router](https://github.com/TanStack/router)<br>
+5. ⬆️ Pushed undefined commit(s) to [wilfriedago/astrowind](https://github.com/wilfriedago/astrowind)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 
