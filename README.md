@@ -34,15 +34,15 @@ Welcome to my GitHub bio. I'm a software engineer, open-source contributor, and 
 	<br>
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Friday, December 18th, 2026, 10:17:41 AM
+Last Updated: Saturday, December 19th, 2026, 9:50:46 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [apache/fineract-loan-origination](https://github.com/apache/fineract-loan-origination)<br>
-2. ⭐ Starred [loopyreviews/qubit](https://github.com/loopyreviews/qubit)<br>
-3. ⭐ Starred [grpc/grpc-web](https://github.com/grpc/grpc-web)<br>
-4. ⭐ Starred [openai/math](https://github.com/openai/math)<br>
-5. ⭐ Starred [rokartur/rscode](https://github.com/rokartur/rscode)<br>
+1. ⭐ Starred [typst/packages](https://github.com/typst/packages)<br>
+2. ⭐ Starred [apache/fineract-loan-origination](https://github.com/apache/fineract-loan-origination)<br>
+3. ⭐ Starred [loopyreviews/qubit](https://github.com/loopyreviews/qubit)<br>
+4. ⭐ Starred [grpc/grpc-web](https://github.com/grpc/grpc-web)<br>
+5. ⭐ Starred [openai/math](https://github.com/openai/math)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 
