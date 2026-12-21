@@ -1,14 +1,8 @@
 ## Hi, I'm Will 👋
 
-**Software Engineer · Fintech · Distributed Systems · Cloud-Native · Applied AI**
+Software engineer building financial infrastructure: distributed, cloud-native systems where every cent is accounted for.
 
-I build financial infrastructure: the systems that move money, keep balances correct, and hold up when things fail.
-
-What draws me in is the engineering under a transaction:
-
-- **Consistency**: keeping state correct across services, retries and partial failures
-- **Safety**: making failure modes predictable, idempotent and recoverable
-- **Auditability**: tracing every change to a balance back to a ledger entry
+I care about how money moves, how transactions stay consistent when things fail, and how every balance traces back to an auditable ledger. Lately I've also been bringing applied AI into that world, without giving up correctness.
 
 ## **🧱 Core Technical Stack**
 - **Languages:** Java/Kotlin, TypeScript, Python, Go
