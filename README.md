@@ -10,13 +10,13 @@ on correctness, reliability, and long-term maintainability.
 
 ## **🧱 Core Technical Stack**
 - **Languages:** Java/Kotlin, TypeScript, Python, Go
-- **Frameworks:** Spring Boot, React, Node.js
+- **Frameworks:** Spring Boot, Quarkus, Frappe, React, Node.js
 - **Infrastructure & Data:** Kubernetes, BigData ecosystems
 - **Architecture:** Distributed systems, Event-Driven Architectures (EDA), Domain-Driven Design (DDD), CQRS, Event Sourcing
 
 ## **Projects**
-- [OpenCBS](https://bftgroup.co/solutions/bft-suite/open-cbs) - a cloud native corebanking system for microfinance institutions, that i leaded the development of.
-- [OpenERP](https://bftgroup.co/solutions/bft-suite/open-erp) - an open source ERP system for microfinance institutions, that i leaded the development of.
+- [OpenCBS](https://bftgroup.co/solutions/bft-suite/open-cbs) — A modular, cloud-native core banking platform designed for microfinance institutions and financial service providers. I lead its architecture and development, with a focus on client management, savings, lending, accounting, transaction processing, branch operations, reporting, system integration and regulatory compliance.
+- [OpenERP](https://bftgroup.co/solutions/bft-suite/open-erp) — An integrated enterprise resource planning platform designed to streamline the business and back-office operations of financial institutions. I lead its development, with a focus on financial management, operational efficiency, business process automation, and system integration, expecially with the OpenCBS core banking platform.
 - [TigerBeetle Platform](https://github.com/wilfriedago/tigerbeetle-platform) is a pre-alpha Go API and web console for working with TigerBeetle. It adds named ledgers, hierarchical accounts, and transaction holds while leaving TigerBeetle in charge of every balance.
 - [Tinymist for Obsidian](https://github.com/wilfriedago/obsidian-tinymist) — write Typst in Obsidian with a live preview and PDF export.
 - [Kala](https://github.com/wilfriedago/native-spring) — a small Kotlin and Spring Boot lab for comparing the JVM and GraalVM Native Image, all the way to Kubernetes.
