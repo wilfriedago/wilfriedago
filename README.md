@@ -1,14 +1,14 @@
 ## Hi, I'm Will 👋
 
-**Software Engineer | Fintech, Distributed Systems & Cloud-Native Engineering**
+**Software Engineer · Fintech · Distributed Systems · Cloud-Native · Applied AI**
 
-I'm a software engineer building reliable financial systems, scalable distributed applications, and intelligent software.
+I build financial infrastructure: the systems that move money, keep balances correct, and hold up when things fail.
 
-I'm particularly interested in the engineering behind financial transactions: how money moves, how transactions remain consistent across distributed systems,
-how failures are handled safely, and how every change to a balance can be traced back to an auditable ledger entry.
+What draws me in is the engineering under a transaction:
 
-My work sits at the intersection of **financial infrastructure, software architecture, cloud-native engineering, and applied AI** — with an emphasis
-on correctness, reliability, and long-term maintainability.
+- **Consistency**: keeping state correct across services, retries and partial failures
+- **Safety**: making failure modes predictable, idempotent and recoverable
+- **Auditability**: tracing every change to a balance back to a ledger entry
 
 ## **🧱 Core Technical Stack**
 - **Languages:** Java/Kotlin, TypeScript, Python, Go
@@ -27,8 +27,8 @@ on correctness, reliability, and long-term maintainability.
 Deepening expertise in **Advanced DDD, Event-Sourced Architectures, and Reactive patterns** to better model and implement sophisticated AI agent behaviors and interactions.
 
 ## **📫 Let's Connect**
-- Email: hi@wilfriedago.me
-- Site: [wilfriedago.me](https://wilfriedago.me)
+- Email: [hi@wilfriedago.me](mailto:hi@wilfriedago.me)
+- Website: [wilfriedago.me](https://wilfriedago.me)
 - LinkedIn: [linkedin.com/in/wilfriedago](https://linkedin.com/in/wilfriedago)
 - I'm always interested in discussing financial infrastructure, distributed systems, software architecture, and challenging engineering problems.
 
