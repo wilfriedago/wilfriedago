@@ -1,5 +1,7 @@
 ## Hi, I'm Will 👋
 
+**Software Engineer | Fintech, Distributed Systems & Cloud-Native Engineering**
+
 I'm a software engineer building reliable financial systems, scalable distributed applications, and intelligent software.
 
 I'm particularly interested in the engineering behind financial transactions: how money moves, how transactions remain consistent across distributed systems,
