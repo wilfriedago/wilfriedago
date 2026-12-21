@@ -34,15 +34,15 @@ Welcome to my GitHub bio. I'm a software engineer, open-source contributor, and 
 	<br>
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Sunday, December 20th, 2026, 9:53:45 AM
+Last Updated: Monday, December 21st, 2026, 11:29:22 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [typst/packages](https://github.com/typst/packages)<br>
-2. ⭐ Starred [apache/fineract-loan-origination](https://github.com/apache/fineract-loan-origination)<br>
-3. ⭐ Starred [loopyreviews/qubit](https://github.com/loopyreviews/qubit)<br>
-4. ⭐ Starred [grpc/grpc-web](https://github.com/grpc/grpc-web)<br>
-5. ⭐ Starred [openai/math](https://github.com/openai/math)<br>
+1. ⭐ Starred [wilfriedago/obsidian-tinymist](https://github.com/wilfriedago/obsidian-tinymist)<br>
+2. ⭐ Starred [mojaloop/sdk-standard-components](https://github.com/mojaloop/sdk-standard-components)<br>
+3. ⭐ Starred [tauri-apps/tauri](https://github.com/tauri-apps/tauri)<br>
+4. ⭐ Starred [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle)<br>
+5. ⭐ Starred [bpmn-io/bpmn-moddle](https://github.com/bpmn-io/bpmn-moddle)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 
