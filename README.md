@@ -1,37 +1,44 @@
-### Hi, I'm Will
+## Hi, I'm Will 👋
 
----
+I'm a software engineer building reliable financial systems, scalable distributed applications, and intelligent software.
 
-Welcome to my GitHub bio. I'm a software engineer, open-source contributor, and [occasional blogger][blog]. I spend my days building full-stack applications and tools using Typescript, Java & Kotlin, and some of the technologies I work with include [AWS](https://aws.amazon.com/fr/), [Next.js](https://nextjs.org/), [Spring Boot](https://spring.io/projects/spring-boot), [Nest.js](https://nestjs.com/), [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss), [Docker](https://www.docker.com/), and occasionally [Laravel](https://laravel.com/).
+I'm particularly interested in the engineering behind financial transactions: how money moves, how transactions remain consistent across distributed systems,
+how failures are handled safely, and how every change to a balance can be traced back to an auditable ledger entry.
 
-- 🔭 Currently diving into Kotlin, and AWS certifications.
-- 👯 Open to new work and collaboration opportunities.
-- ✍️ I express my thoughts through writing to refine my ideas.
-- 🧠 You'll often find me digging into my **second-brain** folder on my laptop—it's a handy resource!
-- 💬 Ask me about anything (I'll answer if possible)
+My work sits at the intersection of **financial infrastructure, software architecture, cloud-native engineering, and applied AI** — with an emphasis
+on correctness, reliability, and long-term maintainability.
 
-## 🎨 Languages and tools
+## **🧱 Core Technical Stack**
+- **Languages:** Java/Kotlin, TypeScript, Python, Go
+- **Frameworks:** Spring Boot, React, Node.js
+- **Infrastructure & Data:** Kubernetes, BigData ecosystems
+- **Architecture:** Distributed systems, Event-Driven Architectures (EDA), Domain-Driven Design (DDD), CQRS, Event Sourcing
 
-[![My skills](https://skillicons.dev/icons?i=java,kotlin,spring,typescript,js,nodejs,nest,python,fastapi,django,aws,docker,vscode,idea,tailwind&perline=15)](https://wilfriedago.dev/about#skills)
+## **Projects**
+- [OpenCBS](https://bftgroup.co/solutions/bft-suite/open-cbs) - a cloud native corebanking system for microfinance institutions, that i leaded the development of.
+- [OpenERP](https://bftgroup.co/solutions/bft-suite/open-erp) - an open source ERP system for microfinance institutions, that i leaded the development of.
+- [TigerBeetle Platform](https://github.com/wilfriedago/tigerbeetle-platform) is a pre-alpha Go API and web console for working with TigerBeetle. It adds named ledgers, hierarchical accounts, and transaction holds while leaving TigerBeetle in charge of every balance.
+- [Tinymist for Obsidian](https://github.com/wilfriedago/obsidian-tinymist) — write Typst in Obsidian with a live preview and PDF export.
+- [Kala](https://github.com/wilfriedago/native-spring) — a small Kotlin and Spring Boot lab for comparing the JVM and GraalVM Native Image, all the way to Kubernetes.
 
-## 📫 Get in touch
-[![web](https://img.shields.io/badge/WEBSITE-12100E?logo=google-earth&color=282A36)][website]
-[![email](https://img.shields.io/badge/MAIL-12100E?logo=mailgun&color=282A36)][mail]
-[![linkedin](https://img.shields.io/badge/LINKEDIN-12100E?logo=linkedin&color=282A36)][linkedin]
+## **🌱 Continuous Learning**
+Deepening expertise in **Advanced DDD, Event-Sourced Architectures, and Reactive patterns** to better model and implement sophisticated AI agent behaviors and interactions.
 
+## **📫 Let's Connect**
+- Email: hi@wilfriedago.me
+- Site: [wilfriedago.me](https://wilfriedago.me)
+- LinkedIn: [linkedin.com/in/wilfriedago](https://linkedin.com/in/wilfriedago)
+- I'm always interested in discussing financial infrastructure, distributed systems, software architecture, and challenging engineering problems.
 
-<details>
-  <summary><b>📊 GitHub Stats</b></summary>
-	<br/>
-	<p align="left">
-		<img width="49.6%" src="https://github-stats-extended-ivory.vercel.app/api?username=wilfriedago&show_icons=true&count_private=true&title_color=10b981&icon_color=10b981&theme=react&hide_border=true" />
-		<img width="49.4%" src="https://streak-stats.demolab.com/?user=wilfriedago&hide_border=true&theme=react&ring=10b981&fire=fff&currStreakNum=fff&sideLabels=10b981&currStreakLabel=10b981&sideNums=fff" />
-	</p>
-</details>
+### **📊 GitHub Stats**
+<br/>
+<p>
+	<img width="49.5%" src="https://github-stats-extended-ivory.vercel.app/api?username=wilfriedago&show_icons=true&count_private=true&title_color=10b981&icon_color=10b981&theme=react&hide_border=true" />
+	<img width="49.5%" src="https://streak-stats.demolab.com/?user=wilfriedago&hide_border=true&theme=react&ring=10b981&fire=fff&currStreakNum=fff&sideLabels=10b981&currStreakLabel=10b981&sideNums=fff" />
+</p>
 
-<details>
-  <summary><b>📅 Recent Github Activity</b></summary>
-	<br>
+### **📅 Recent GitHub Activity**
+<br>
 
 <!--RECENT_ACTIVITY:last_update-->
 Last Updated: Monday, December 21st, 2026, 11:29:22 AM
@@ -44,11 +51,9 @@ Last Updated: Monday, December 21st, 2026, 11:29:22 AM
 4. ⭐ Starred [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle)<br>
 5. ⭐ Starred [bpmn-io/bpmn-moddle](https://github.com/bpmn-io/bpmn-moddle)<br>
 <!--RECENT_ACTIVITY:end-->
-</details>
 
-<details>
-  <summary><b>🕐 Coding activity (last 7 days)</b></summary>
-	<br>
+### **🕐 Coding activity (last 7 days)**
+<br>
 
 <!--START_SECTION:waka-->
 
@@ -62,9 +67,3 @@ Other             1 hr 32 mins          █░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
-</details>
-
-[website]: https://wilfriedago.me
-[linkedin]: https://linkedin.com/in/wilfriedago
-[blog]: https://wilfriedago.me/blog
-[mail]: mailto:hello@wilfriedago.me
