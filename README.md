@@ -32,16 +32,22 @@ Deepening expertise in **Advanced DDD, Event-Sourced Architectures, and Reactive
 - LinkedIn: [linkedin.com/in/wilfriedago](https://linkedin.com/in/wilfriedago)
 - I'm always interested in discussing financial infrastructure, distributed systems, software architecture, and challenging engineering problems.
 
-### **📊 GitHub Stats**
-<br/>
-<p>
-	<img width="49.5%" src="https://github-stats-extended-ivory.vercel.app/api?username=wilfriedago&show_icons=true&count_private=true&title_color=10b981&icon_color=10b981&theme=react&hide_border=true" />
-	<img width="49.5%" src="https://streak-stats.demolab.com/?user=wilfriedago&hide_border=true&theme=react&ring=10b981&fire=fff&currStreakNum=fff&sideLabels=10b981&currStreakLabel=10b981&sideNums=fff" />
-</p>
+<details>
+	<summary>
+		<b>&nbsp;📊 GitHub Stats</b>
+	</summary>
+	<br>
+	<p>
+		<img width="49.5%" src="https://github-stats-extended-ivory.vercel.app/api?username=wilfriedago&show_icons=true&count_private=true&title_color=10b981&icon_color=10b981&theme=react&hide_border=true" />
+		<img width="49.5%" src="https://streak-stats.demolab.com/?user=wilfriedago&hide_border=true&theme=react&ring=10b981&fire=fff&currStreakNum=fff&sideLabels=10b981&currStreakLabel=10b981&sideNums=fff" />
+	</p>
+</details>
 
-### **📅 Recent GitHub Activity**
-<br>
-
+<details>
+	<summary>
+		<b>&nbsp;📅 Recent GitHub Activity</b>
+	</summary>
+	<br>
 <!--RECENT_ACTIVITY:last_update-->
 Last Updated: Monday, December 21st, 2026, 11:29:22 AM
 <!--RECENT_ACTIVITY:last_update_end-->
@@ -53,10 +59,13 @@ Last Updated: Monday, December 21st, 2026, 11:29:22 AM
 4. ⭐ Starred [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle)<br>
 5. ⭐ Starred [bpmn-io/bpmn-moddle](https://github.com/bpmn-io/bpmn-moddle)<br>
 <!--RECENT_ACTIVITY:end-->
+</details>
 
-### **🕐 Coding activity (last 7 days)**
-<br>
-
+<details>
+	<summary>
+		<b>&nbsp;🕐 Coding activity (last 7 days)</b>
+	</summary>
+	<br>
 <!--START_SECTION:waka-->
 
 ```python
@@ -69,3 +78,4 @@ Other             1 hr 32 mins          █░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
+</details>
