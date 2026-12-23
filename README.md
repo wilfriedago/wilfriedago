@@ -43,15 +43,15 @@ Deepening expertise in **Advanced DDD, Event-Sourced Architectures, and Reactive
 	</summary>
 	<br>
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 22nd, 2026, 10:58:22 AM
+Last Updated: Wednesday, December 23rd, 2026, 11:07:55 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [gavindsouza/awesome-frappe](https://github.com/gavindsouza/awesome-frappe)<br>
-2. ⭐ Starred [orbelhq/go-framework](https://github.com/orbelhq/go-framework)<br>
-3. ⭐ Starred [wilfriedago/obsidian-tinymist](https://github.com/wilfriedago/obsidian-tinymist)<br>
-4. ⭐ Starred [mojaloop/sdk-standard-components](https://github.com/mojaloop/sdk-standard-components)<br>
-5. ⭐ Starred [tauri-apps/tauri](https://github.com/tauri-apps/tauri)<br>
+1. ⭐ Starred [rtCamp/Frappe-Manager](https://github.com/rtCamp/Frappe-Manager)<br>
+2. ⭐ Starred [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)<br>
+3. ⭐ Starred [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)<br>
+4. ⭐ Starred [gavindsouza/awesome-frappe](https://github.com/gavindsouza/awesome-frappe)<br>
+5. ⭐ Starred [orbelhq/go-framework](https://github.com/orbelhq/go-framework)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 
