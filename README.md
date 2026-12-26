@@ -43,15 +43,15 @@ Deepening expertise in **Advanced DDD, Event-Sourced Architectures, and Reactive
 	</summary>
 	<br>
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Friday, December 25th, 2026, 11:17:55 AM
+Last Updated: Saturday, December 26th, 2026, 10:47:30 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ❌ Closed PR [#17](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
-2. ❌ Closed PR [#18](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
-3. ❌ Closed PR [#19](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
-4. ❌ Closed PR [#20](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
-5. ❌ Closed PR [#22](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
+1. ⭐ Starred [texpile/texpile](https://github.com/texpile/texpile)<br>
+2. ❌ Closed PR [#17](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
+3. ❌ Closed PR [#18](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
+4. ❌ Closed PR [#19](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
+5. ❌ Closed PR [#20](undefined) in [wilfriedago/v0-portfolio](https://github.com/wilfriedago/v0-portfolio)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 
